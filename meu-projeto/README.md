@@ -35,3 +35,7 @@ Comparei as mudancas locais com `git diff` antes de adiciona-las ao stage.
 ## Dia 6
 
 Separei as alteracoes em commits pequenos para manter o historico facil de revisar.
+
+## Dia 7
+
+Finalize a simulacao de uma semana de pratica revisando o fluxo completo de trabalho.
