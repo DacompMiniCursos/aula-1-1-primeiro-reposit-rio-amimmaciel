@@ -38,4 +38,15 @@ Separei as alteracoes em commits pequenos para manter o historico facil de revis
 
 ## Dia 7
 
-Finalize a simulacao de uma semana de pratica revisando o fluxo completo de trabalho.
+Finalizei a simulacao de uma semana de pratica revisando o fluxo completo de trabalho.
+
+## Uso do `git diff`
+
+Antes de commitar o `.gitignore`, usei `git diff --no-index /dev/null .gitignore` para visualizar a criacao do arquivo:
+
+```diff
++ .DS_Store
++ Thumbs.db
++ *.log
++ node_modules/
+```
