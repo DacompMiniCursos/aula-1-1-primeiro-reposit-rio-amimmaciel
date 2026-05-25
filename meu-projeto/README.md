@@ -23,3 +23,7 @@ Revisei o README e organizei as informacoes para deixar a entrega mais clara.
 ## Dia 3
 
 Usei mensagens de commit mais especificas para facilitar a leitura do historico.
+
+## Dia 4
+
+Conferi o estado do repositorio antes de preparar novas alteracoes para commit.
