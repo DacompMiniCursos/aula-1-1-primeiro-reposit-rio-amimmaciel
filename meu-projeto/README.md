@@ -50,3 +50,29 @@ Antes de commitar o `.gitignore`, usei `git diff --no-index /dev/null .gitignore
 + *.log
 + node_modules/
 ```
+
+## Uso do `git revert`
+
+Criei um commit temporario e depois usei `git revert HEAD` para desfazer a alteracao mantendo o historico do projeto.
+
+## Historico resumido
+
+Saida de `git log --oneline`:
+
+```text
+2702288 Revert "docs: adiciona linha temporaria para revert"
+ddbd5d0 docs: adiciona linha temporaria para revert
+9cca7a7 docs: adiciona gitignore e registro de diff
+5391707 docs: registra dia 7 da pratica
+75a8558 docs: registra dia 6 da pratica
+7e9b932 docs: registra dia 5 da pratica
+bc5c315 docs: registra dia 4 da pratica
+e41a7d9 docs: registra dia 3 da pratica
+ee96f8f docs: registra dia 2 da pratica
+0b0bc03 docs: registra dia 1 da pratica
+374fc2f docs: lista comandos iniciais
+9d53864 docs: detalha objetivo do projeto
+92f4872 docs: adiciona descrição ao projeto
+9be6bf2 add deadline
+a914f3a Setting up GitHub Classroom Feedback
+```
