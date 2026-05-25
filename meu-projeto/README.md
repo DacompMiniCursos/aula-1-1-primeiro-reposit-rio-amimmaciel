@@ -27,3 +27,7 @@ Usei mensagens de commit mais especificas para facilitar a leitura do historico.
 ## Dia 4
 
 Conferi o estado do repositorio antes de preparar novas alteracoes para commit.
+
+## Dia 5
+
+Comparei as mudancas locais com `git diff` antes de adiciona-las ao stage.
