@@ -31,3 +31,7 @@ Conferi o estado do repositorio antes de preparar novas alteracoes para commit.
 ## Dia 5
 
 Comparei as mudancas locais com `git diff` antes de adiciona-las ao stage.
+
+## Dia 6
+
+Separei as alteracoes em commits pequenos para manter o historico facil de revisar.
