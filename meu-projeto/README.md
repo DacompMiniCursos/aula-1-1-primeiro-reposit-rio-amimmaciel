@@ -19,3 +19,7 @@ Criei a estrutura inicial do projeto e confirmei que o Git estava acompanhando a
 ## Dia 2
 
 Revisei o README e organizei as informacoes para deixar a entrega mais clara.
+
+## Dia 3
+
+Usei mensagens de commit mais especificas para facilitar a leitura do historico.
