@@ -11,3 +11,7 @@ Aprender a iniciar um repositorio, acompanhar mudancas e registrar o historico c
 - `git status`
 - `git add`
 - `git commit`
+
+## Dia 1
+
+Criei a estrutura inicial do projeto e confirmei que o Git estava acompanhando as alteracoes.
