@@ -50,3 +50,7 @@ Antes de commitar o `.gitignore`, usei `git diff --no-index /dev/null .gitignore
 + *.log
 + node_modules/
 ```
+
+## Commit temporario
+
+Esta linha sera revertida para demonstrar o comando `git revert`.
