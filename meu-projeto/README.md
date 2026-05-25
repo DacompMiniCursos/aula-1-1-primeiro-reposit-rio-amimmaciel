@@ -15,3 +15,7 @@ Aprender a iniciar um repositorio, acompanhar mudancas e registrar o historico c
 ## Dia 1
 
 Criei a estrutura inicial do projeto e confirmei que o Git estava acompanhando as alteracoes.
+
+## Dia 2
+
+Revisei o README e organizei as informacoes para deixar a entrega mais clara.
